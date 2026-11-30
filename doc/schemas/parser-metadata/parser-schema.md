@@ -70,10 +70,10 @@
 | - [parser_run_id](#parser_run_id )                           | No      | string           | No         | -          | Parser run ID                                                                                                                                                                 |
 | + [documentType](#documentType )                             | No      | enum (of string) | No         | -          | Type of document                                                                                                                                                              |
 | - [uri](#uri )                                               | No      | string or null   | No         | -          | Document URI                                                                                                                                                                  |
-| - [court](#court )                                           | No      | string           | No         | -          | Court                                                                                                                                                                         |
+| - [court](#court )                                           | No      | string or null   | No         | -          | Court                                                                                                                                                                         |
 | - [cite](#cite )                                             | No      | string or null   | No         | -          | Citation                                                                                                                                                                      |
 | - [date](#date )                                             | No      | Combination      | No         | -          | Date of document                                                                                                                                                              |
-| - [name](#name )                                             | No      | string           | No         | -          | Name of document                                                                                                                                                              |
+| - [name](#name )                                             | No      | string or null   | No         | -          | Name of document                                                                                                                                                              |
 | - [attachments](#attachments )                               | No      | Combination      | No         | -          | Attachments                                                                                                                                                                   |
 | - [error-messages](#error-messages )                         | No      | array            | No         | -          | Error messages                                                                                                                                                                |
 | - [extensions](#extensions )                                 | No      | null or object   | No         | -          | -                                                                                                                                                                             |
@@ -122,10 +122,10 @@ Must be one of:
 
 **Title:** Court
 
-|              |          |
-| ------------ | -------- |
-| **Type**     | `string` |
-| **Required** | No       |
+|              |                  |
+| ------------ | ---------------- |
+| **Type**     | `string or null` |
+| **Required** | No               |
 
 **Description:** An FCL court identifier code. Must be one of the values in the [list of courts](https://github.com/nationalarchives/ds-caselaw-utils/blob/main/courts.md).
 
@@ -178,10 +178,10 @@ Must be one of:
 
 **Title:** Name of document
 
-|              |          |
-| ------------ | -------- |
-| **Type**     | `string` |
-| **Required** | No       |
+|              |                  |
+| ------------ | ---------------- |
+| **Type**     | `string or null` |
+| **Required** | No               |
 
 **Description:** The title of the document for indexing purposes. May be different from the exact text which appears in the document.
 
