@@ -16,6 +16,15 @@ r""" Citation. """
 
 
 
+Court = str | None
+r"""
+Court.
+
+An FCL court identifier code. Must be one of the values in the [list of courts](https://github.com/nationalarchives/ds-caselaw-utils/blob/main/courts.md).
+"""
+
+
+
 Date = str
 r"""
 Date.
@@ -100,6 +109,15 @@ A value for this metadata. May be either a plain string, or a JSON object with a
 
 
 
+NameOfDocument = str | None
+r"""
+Name of document.
+
+The title of the document for indexing purposes. May be different from the exact text which appears in the document.
+"""
+
+
+
 Null: TypeAlias = None
 r""" Null. """
 
@@ -131,7 +149,7 @@ ParserProcessMetadata = TypedDict('ParserProcessMetadata', {
     # | Court.
     # | 
     # | An FCL court identifier code. Must be one of the values in the [list of courts](https://github.com/nationalarchives/ds-caselaw-utils/blob/main/courts.md).
-    'court': str,
+    'court': "Court",
     # | Citation.
     'cite': "Citation",
     # | Date of document.
@@ -144,7 +162,7 @@ ParserProcessMetadata = TypedDict('ParserProcessMetadata', {
     # | Name of document.
     # | 
     # | The title of the document for indexing purposes. May be different from the exact text which appears in the document.
-    'name': str,
+    'name': "NameOfDocument",
     # | Attachments.
     # | 
     # | A list of attachments to the document.

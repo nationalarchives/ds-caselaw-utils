@@ -23,7 +23,7 @@
     "court": {
       "title": "Court",
       "description": "An FCL court identifier code. Must be one of the values in the [list of courts](https://github.com/nationalarchives/ds-caselaw-utils/blob/main/courts.md).",
-      "type": "string"
+      "type": ["string", "null"]
     },
     "cite": {
       "title": "Citation",
@@ -47,7 +47,7 @@
     "name": {
       "title": "Name of document",
       "description": "The title of the document for indexing purposes. May be different from the exact text which appears in the document.",
-      "type": "string"
+      "type": ["string", "null"]
     },
     "attachments": {
       "title": "Attachments",

@@ -6,7 +6,11 @@ All notable changes to this project will be documented in this file.
 
 ### Feat
 
-- Parser metadata schema: add `proceedings_identifier` metadata field
+- update schema to include proceedings_identifier metadata field
+
+### Fix
+
+- **Schema**: allow documents to have no title or court
 
 ## v5.2.0 (2026-11-16)
 

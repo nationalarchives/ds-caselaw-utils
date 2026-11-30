@@ -112,10 +112,10 @@
 | - [parser_run_id](#parameters_PARSER_parser_run_id )                           | No      | string           | No         | -          | Parser run ID                                                                                                                                                                 |
 | + [documentType](#parameters_PARSER_documentType )                             | No      | enum (of string) | No         | -          | Type of document                                                                                                                                                              |
 | - [uri](#parameters_PARSER_uri )                                               | No      | string or null   | No         | -          | Document URI                                                                                                                                                                  |
-| - [court](#parameters_PARSER_court )                                           | No      | string           | No         | -          | Court                                                                                                                                                                         |
+| - [court](#parameters_PARSER_court )                                           | No      | string or null   | No         | -          | Court                                                                                                                                                                         |
 | - [cite](#parameters_PARSER_cite )                                             | No      | string or null   | No         | -          | Citation                                                                                                                                                                      |
 | - [date](#parameters_PARSER_date )                                             | No      | Combination      | No         | -          | Date of document                                                                                                                                                              |
-| - [name](#parameters_PARSER_name )                                             | No      | string           | No         | -          | Name of document                                                                                                                                                              |
+| - [name](#parameters_PARSER_name )                                             | No      | string or null   | No         | -          | Name of document                                                                                                                                                              |
 | - [attachments](#parameters_PARSER_attachments )                               | No      | Combination      | No         | -          | Attachments                                                                                                                                                                   |
 | - [error-messages](#parameters_PARSER_error-messages )                         | No      | array            | No         | -          | Error messages                                                                                                                                                                |
 | - [extensions](#parameters_PARSER_extensions )                                 | No      | null or object   | No         | -          | -                                                                                                                                                                             |
@@ -164,10 +164,10 @@ Must be one of:
 
 **Title:** Court
 
-|              |          |
-| ------------ | -------- |
-| **Type**     | `string` |
-| **Required** | No       |
+|              |                  |
+| ------------ | ---------------- |
+| **Type**     | `string or null` |
+| **Required** | No               |
 
 **Description:** An FCL court identifier code. Must be one of the values in the [list of courts](https://github.com/nationalarchives/ds-caselaw-utils/blob/main/courts.md).
 
@@ -220,10 +220,10 @@ Must be one of:
 
 **Title:** Name of document
 
-|              |          |
-| ------------ | -------- |
-| **Type**     | `string` |
-| **Required** | No       |
+|              |                  |
+| ------------ | ---------------- |
+| **Type**     | `string or null` |
+| **Required** | No               |
 
 **Description:** The title of the document for indexing purposes. May be different from the exact text which appears in the document.
 
