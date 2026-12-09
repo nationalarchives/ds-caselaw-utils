@@ -44,6 +44,10 @@ class TestCourt(unittest.TestCase):
         court = CourtFactory({"noun": "tribunal"})
         self.assertEqual("tribunal", court.noun)
 
+    def test_geographical_jurisdiction(self):
+        court = CourtFactory({"geographical_jurisdiction": "GB-EAW"})
+        self.assertEqual("GB-EAW", court.geographical_jurisdiction)
+
     def test_param_aliases(self):
         court = CourtFactory({"param": "param_1", "extra_params": ["param_2"]})
         self.assertEqual(["param_1", "param_2"], court.param_aliases)
@@ -201,6 +205,14 @@ class TestCourtWithJurisdiction(unittest.TestCase):
 
         self.assertEqual(cwj.noun, "tribunal")
         court.mock_noun.assert_called()
+
+    def test_geographical_jurisdiction(self):
+        court = mock_with_properties({"geographical_jurisdiction": "GB-GBN"})
+        jurisdiction = mock_with_properties({})
+        cwj = CourtWithJurisdiction(court, jurisdiction)
+
+        self.assertEqual(cwj.geographical_jurisdiction, "GB-GBN")
+        court.mock_geographical_jurisdiction.assert_called()
 
     def test_link_and_iri_with_default_iri(self):
         # It returns the court link

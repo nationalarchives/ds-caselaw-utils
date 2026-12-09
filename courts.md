@@ -5,157 +5,157 @@
 
 ## supreme_court
 
-| Name | Noun | Code | Param | Example NCNs | Start | End | Show to editors? | Advanced search filter? | Show in public directory? | Of record? |
-| ---- | ---- | ---- | ----- | ------------ | ----- | --- | ----- | ----------- | ----------- | ---------- |
-| United Kingdom Supreme Court | court | UKSC | uksc | [2013] UKSC 42 | 2009 | – | ✅ | ✅ | ✅ | ✅ |
+| Name | Noun | Code | Param | Example NCNs | Start | End | Geographical jurisdiction | Show to editors? | Advanced search filter? | Show in public directory? | Of record? |
+| ---- | ---- | ---- | ----- | ------------ | ----- | --- | ----------------------- | ----- | ----------- | ----------- | ---------- |
+| United Kingdom Supreme Court | court | UKSC | uksc | [2013] UKSC 42 | 2009 | – | GB-UKM | ✅ | ✅ | ✅ | ✅ |
 
 ## privy_council
 
-| Name | Noun | Code | Param | Example NCNs | Start | End | Show to editors? | Advanced search filter? | Show in public directory? | Of record? |
-| ---- | ---- | ---- | ----- | ------------ | ----- | --- | ----- | ----------- | ----------- | ---------- |
-| Privy Council | court | UKPC | ukpc | [2011] UKPC 25 | 2009 | – | ✅ | ✅ | ✅ | ✅ |
+| Name | Noun | Code | Param | Example NCNs | Start | End | Geographical jurisdiction | Show to editors? | Advanced search filter? | Show in public directory? | Of record? |
+| ---- | ---- | ---- | ----- | ------------ | ----- | --- | ----------------------- | ----- | ----------- | ----------- | ---------- |
+| Privy Council | court | UKPC | ukpc | [2011] UKPC 25 | 2009 | – | GB-UKM | ✅ | ✅ | ✅ | ✅ |
 
 ## Court of Appeal (court_of_appeal)
 
-| Name | Noun | Code | Param | Example NCNs | Start | End | Show to editors? | Advanced search filter? | Show in public directory? | Of record? |
-| ---- | ---- | ---- | ----- | ------------ | ----- | --- | ----- | ----------- | ----------- | ---------- |
-| Civil Division | court | EWCA-Civil | ewca/civ | [2008] EWCA Civ 649 | 2001 | – | ✅ | ✅ | ✅ | ✅ |
-| Criminal Division | court | EWCA-Criminal | ewca/crim | [2014] EWCA Crim 420 | 2003 | – | ✅ | ✅ | ✅ | ✅ |
+| Name | Noun | Code | Param | Example NCNs | Start | End | Geographical jurisdiction | Show to editors? | Advanced search filter? | Show in public directory? | Of record? |
+| ---- | ---- | ---- | ----- | ------------ | ----- | --- | ----------------------- | ----- | ----------- | ----------- | ---------- |
+| Civil Division | court | EWCA-Civil | ewca/civ | [2008] EWCA Civ 649 | 2001 | – | GB-EAW | ✅ | ✅ | ✅ | ✅ |
+| Criminal Division | court | EWCA-Criminal | ewca/crim | [2014] EWCA Crim 420 | 2003 | – | GB-EAW | ✅ | ✅ | ✅ | ✅ |
 
 ## High Court (England and Wales) (high_court)
 
-| Name | Noun | Code | Param | Example NCNs | Start | End | Show to editors? | Advanced search filter? | Show in public directory? | Of record? |
-| ---- | ---- | ---- | ----- | ------------ | ----- | --- | ----- | ----------- | ----------- | ---------- |
-| Administrative Court | court | EWHC-KBD-Admin | ewhc/admin | [2025] EWHC 2152 (Admin) | 2022 | – | ❌ | ❌ | ❌ | ✅ |
-| Administrative Court | court | EWHC-QBD-Admin | ewhc/admin | [2009] EWHC 995 (Admin) | 2003 | – | ✅ | ✅ | ✅ | ✅ |
-| Admiralty Court | court | EWHC-BPD-Admiralty | ewhc/admlty | [2024] EWHC 16 (Admlty) | 2026 | – | ❌ | ❌ | ❌ | ✅ |
-| Admiralty Court | court | EWHC-KBD-Admiralty | ewhc/admlty | [2024] EWHC 16 (Admlty) | 2022 | – | ❌ | ❌ | ❌ | ✅ |
-| Admiralty Court | court | EWHC-QBD-Admiralty | ewhc/admlty | [2018] EWHC 82 (Admlty) | 2003 | – | ✅ | ✅ | ✅ | ✅ |
-| Business List | court | EWHC-BPD-Business | – | – | 2026 | – | ❌ | ❌ | ❌ | ✅ |
-| Business List | court | EWHC-Chancery-Business | – | – | – | – | ❌ | ❌ | ❌ | ✅ |
-| Business and Property Courts | court | EWHC-Chancery-BusinessAndProperty | – | – | – | – | ❌ | ❌ | ❌ | ✅ |
-| Business and Property Courts | court | EWHC-KBD-BusinessAndProperty | – | – | – | – | ❌ | ❌ | ❌ | ✅ |
-| Business and Property Courts | court | EWHC-QBD-BusinessAndProperty | – | – | – | – | ❌ | ❌ | ❌ | ✅ |
-| Business and Property Division Appeals List | court | EWHC-BPD-Appeals | – | – | – | – | ❌ | ❌ | ❌ | ✅ |
-| Business and Property Division | court | EWHC-BPD | ewhc/bp | [2026] EWHC 2142 (BP) | 2026 | – | ✅ | ✅ | ✅ | ✅ |
-| Chancery Division | court | EWHC-Chancery | ewhc/ch | [2016] EWHC 2142 (Ch) | 2003 | 2026 | ✅ | ✅ | ✅ | ✅ |
-| Circuit Commercial Court | court | EWHC-BPD-Commercial-Circuit | – | [2023] EWHC 2168 (Comm) | 2026 | – | ❌ | ❌ | ❌ | ✅ |
-| Circuit Commercial Court | court | EWHC-KBD-Commercial-Circuit | – | [2023] EWHC 2168 (Comm) | – | – | ❌ | ❌ | ❌ | ✅ |
-| Circuit Commercial Court | court | EWHC-QBD-Commercial-Circuit | – | [2021] EWHC 286 (Comm) | – | – | ❌ | ❌ | ❌ | ✅ |
-| Commercial Court | court | EWHC-BPD-Commercial | ewhc/comm | [2024] EWHC 789 (Comm) | 2026 | – | ❌ | ❌ | ❌ | ✅ |
-| Commercial Court | court | EWHC-KBD-Commercial | ewhc/comm | [2024] EWHC 789 (Comm) | 2022 | – | ❌ | ❌ | ❌ | ✅ |
-| Commercial Court | court | EWHC-QBD-Commercial | ewhc/comm | [2011] EWHC 68 (Comm) | 2003 | – | ✅ | ✅ | ✅ | ✅ |
-| Competition List | court | EWHC-BPD-Competition | – | – | 2026 | – | ❌ | ❌ | ❌ | ✅ |
-| Family Division | court | EWHC-Family | ewhc/fam | [2013] EWHC 3158 (Fam) | 2003 | – | ✅ | ✅ | ✅ | ✅ |
-| Financial List | court | EWHC-BPD-Commercial-Financial | – | [2025] EWHC 1881 (Comm) | 2026 | – | ❌ | ❌ | ❌ | ✅ |
-| Financial List | court | EWHC-Chancery-Financial | – | – | – | – | ❌ | ❌ | ❌ | ✅ |
-| Financial List | court | EWHC-KBD-Commercial-Financial | – | [2025] EWHC 1881 (Comm) | – | – | ❌ | ❌ | ❌ | ✅ |
-| Financial List | court | EWHC-QBD-Commercial-Financial | – | [2014] EWHC 3156 (Comm) | – | – | ❌ | ❌ | ❌ | ✅ |
-| High Court (Chancery Appeals) | court | EWHC-Chancery-Appeals | – | – | – | – | ❌ | ❌ | ❌ | ✅ |
-| High Court | court | EWHC | – | – | – | – | ❌ | ❌ | ❌ | ✅ |
-| Insolvency and Companies List | court | EWHC-BPD-InsolvencyAndCompanies | – | – | 2026 | – | ❌ | ❌ | ❌ | ✅ |
-| Insolvency and Companies List | court | EWHC-Chancery-InsolvencyAndCompanies | – | – | – | – | ❌ | ❌ | ❌ | ✅ |
-| Intellectual Property Enterprise Court | court | EWHC-BPD-IPEC | ewhc/ipec | [2014] EWHC 349 (IPEC) | 2026 | – | ❌ | ❌ | ❌ | ✅ |
-| Intellectual Property Enterprise Court | court | EWHC-Chancery-IPEC | ewhc/ipec | [2014] EWHC 349 (IPEC) | 2013 | – | ✅ | ✅ | ✅ | ✅ |
-| Intellectual Property List | court | EWHC-BPD-IntellectualProperty | – | – | 2026 | – | ❌ | ❌ | ❌ | ✅ |
-| Intellectual Property List | court | EWHC-Chancery-IntellectualProperty | – | – | – | – | ❌ | ❌ | ❌ | ✅ |
-| King's / Queen's Bench Division | court | TNA-EWHC-KBQBD | ewhc/kb | [2022] EWHC 2387 (KB) | 2003 | – | ❌ | ✅ | ✅ | ✅ |
-| King's Bench Division | court | EWHC-KBD | ewhc/kb | [2024] EWHC 285 (KB) | 2022 | – | ✅ | ❌ | ❌ | ✅ |
-| Mercantile Court | court | EWHC-Mercantile | ewhc/mercantile | [2014] EWHC 1195 (Mercantile) | 2008 | 2014 | ✅ | ✅ | ✅ | ✅ |
-| Patents Court | court | EWHC-BPD-Patents | ewhc/pat | [2015] EWHC 3163 (Pat) | 2026 | – | ❌ | ❌ | ❌ | ✅ |
-| Patents Court | court | EWHC-Chancery-Patents | ewhc/pat | [2015] EWHC 3163 (Pat) | 2003 | – | ✅ | ✅ | ✅ | ✅ |
-| Planning Court | court | EWHC-KBD-Planning | – | – | – | – | ❌ | ❌ | ❌ | ✅ |
-| Planning Court | court | EWHC-QBD-Planning | – | – | – | – | ❌ | ❌ | ❌ | ✅ |
-| Property, Trusts and Probate List | court | EWHC-BPD-PropertyTrustsProbate | – | – | 2026 | – | ❌ | ❌ | ❌ | ✅ |
-| Property, Trusts and Probate List | court | EWHC-Chancery-PropertyTrustsProbate | – | – | – | – | ❌ | ❌ | ❌ | ✅ |
-| Queen's Bench Division | court | EWHC-QBD | ewhc/qb | [2019] EWHC 2488 (QB) | 2003 | 2022 | ✅ | ❌ | ❌ | ✅ |
-| Revenue list | court | EWHC-BPD-Revenue | – | – | 2026 | – | ❌ | ❌ | ❌ | ✅ |
-| Senior Courts Costs Office | court | EWHC-SeniorCourtsCosts | ewhc/scco | [2022] EWHC 3349 (SCCO) | 2003 | – | ✅ | ✅ | ✅ | ✅ |
-| Technology and Construction Court | court | EWHC-BPD-TCC | ewhc/tcc | [2024] EWHC 802 (TCC) | 2026 | – | ❌ | ❌ | ❌ | ✅ |
-| Technology and Construction Court | court | EWHC-KBD-TCC | ewhc/tcc | [2024] EWHC 802 (TCC) | 2003 | – | ❌ | ❌ | ❌ | ✅ |
-| Technology and Construction Court | court | EWHC-QBD-TCC | ewhc/tcc | [2014] EWHC 1800 (TCC) | 2003 | – | ✅ | ✅ | ✅ | ✅ |
+| Name | Noun | Code | Param | Example NCNs | Start | End | Geographical jurisdiction | Show to editors? | Advanced search filter? | Show in public directory? | Of record? |
+| ---- | ---- | ---- | ----- | ------------ | ----- | --- | ----------------------- | ----- | ----------- | ----------- | ---------- |
+| Administrative Court | court | EWHC-KBD-Admin | ewhc/admin | [2025] EWHC 2152 (Admin) | 2022 | – | GB-EAW | ❌ | ❌ | ❌ | ✅ |
+| Administrative Court | court | EWHC-QBD-Admin | ewhc/admin | [2009] EWHC 995 (Admin) | 2003 | – | GB-EAW | ✅ | ✅ | ✅ | ✅ |
+| Admiralty Court | court | EWHC-BPD-Admiralty | ewhc/admlty | [2024] EWHC 16 (Admlty) | 2026 | – | GB-EAW | ❌ | ❌ | ❌ | ✅ |
+| Admiralty Court | court | EWHC-KBD-Admiralty | ewhc/admlty | [2024] EWHC 16 (Admlty) | 2022 | – | GB-EAW | ❌ | ❌ | ❌ | ✅ |
+| Admiralty Court | court | EWHC-QBD-Admiralty | ewhc/admlty | [2018] EWHC 82 (Admlty) | 2003 | – | GB-EAW | ✅ | ✅ | ✅ | ✅ |
+| Business List | court | EWHC-BPD-Business | – | – | 2026 | – | GB-EAW | ❌ | ❌ | ❌ | ✅ |
+| Business List | court | EWHC-Chancery-Business | – | – | – | – | GB-EAW | ❌ | ❌ | ❌ | ✅ |
+| Business and Property Courts | court | EWHC-Chancery-BusinessAndProperty | – | – | – | – | GB-EAW | ❌ | ❌ | ❌ | ✅ |
+| Business and Property Courts | court | EWHC-KBD-BusinessAndProperty | – | – | – | – | GB-EAW | ❌ | ❌ | ❌ | ✅ |
+| Business and Property Courts | court | EWHC-QBD-BusinessAndProperty | – | – | – | – | GB-EAW | ❌ | ❌ | ❌ | ✅ |
+| Business and Property Division Appeals List | court | EWHC-BPD-Appeals | – | – | – | – | GB-EAW | ❌ | ❌ | ❌ | ✅ |
+| Business and Property Division | court | EWHC-BPD | ewhc/bp | [2026] EWHC 2142 (BP) | 2026 | – | GB-EAW | ✅ | ✅ | ✅ | ✅ |
+| Chancery Division | court | EWHC-Chancery | ewhc/ch | [2016] EWHC 2142 (Ch) | 2003 | 2026 | GB-EAW | ✅ | ✅ | ✅ | ✅ |
+| Circuit Commercial Court | court | EWHC-BPD-Commercial-Circuit | – | [2023] EWHC 2168 (Comm) | 2026 | – | GB-EAW | ❌ | ❌ | ❌ | ✅ |
+| Circuit Commercial Court | court | EWHC-KBD-Commercial-Circuit | – | [2023] EWHC 2168 (Comm) | – | – | GB-EAW | ❌ | ❌ | ❌ | ✅ |
+| Circuit Commercial Court | court | EWHC-QBD-Commercial-Circuit | – | [2021] EWHC 286 (Comm) | – | – | GB-EAW | ❌ | ❌ | ❌ | ✅ |
+| Commercial Court | court | EWHC-BPD-Commercial | ewhc/comm | [2024] EWHC 789 (Comm) | 2026 | – | GB-EAW | ❌ | ❌ | ❌ | ✅ |
+| Commercial Court | court | EWHC-KBD-Commercial | ewhc/comm | [2024] EWHC 789 (Comm) | 2022 | – | GB-EAW | ❌ | ❌ | ❌ | ✅ |
+| Commercial Court | court | EWHC-QBD-Commercial | ewhc/comm | [2011] EWHC 68 (Comm) | 2003 | – | GB-EAW | ✅ | ✅ | ✅ | ✅ |
+| Competition List | court | EWHC-BPD-Competition | – | – | 2026 | – | GB-EAW | ❌ | ❌ | ❌ | ✅ |
+| Family Division | court | EWHC-Family | ewhc/fam | [2013] EWHC 3158 (Fam) | 2003 | – | GB-EAW | ✅ | ✅ | ✅ | ✅ |
+| Financial List | court | EWHC-BPD-Commercial-Financial | – | [2025] EWHC 1881 (Comm) | 2026 | – | GB-EAW | ❌ | ❌ | ❌ | ✅ |
+| Financial List | court | EWHC-Chancery-Financial | – | – | – | – | GB-EAW | ❌ | ❌ | ❌ | ✅ |
+| Financial List | court | EWHC-KBD-Commercial-Financial | – | [2025] EWHC 1881 (Comm) | – | – | GB-EAW | ❌ | ❌ | ❌ | ✅ |
+| Financial List | court | EWHC-QBD-Commercial-Financial | – | [2014] EWHC 3156 (Comm) | – | – | GB-EAW | ❌ | ❌ | ❌ | ✅ |
+| High Court (Chancery Appeals) | court | EWHC-Chancery-Appeals | – | – | – | – | GB-EAW | ❌ | ❌ | ❌ | ✅ |
+| High Court | court | EWHC | – | – | – | – | GB-EAW | ❌ | ❌ | ❌ | ✅ |
+| Insolvency and Companies List | court | EWHC-BPD-InsolvencyAndCompanies | – | – | 2026 | – | GB-EAW | ❌ | ❌ | ❌ | ✅ |
+| Insolvency and Companies List | court | EWHC-Chancery-InsolvencyAndCompanies | – | – | – | – | GB-EAW | ❌ | ❌ | ❌ | ✅ |
+| Intellectual Property Enterprise Court | court | EWHC-BPD-IPEC | ewhc/ipec | [2014] EWHC 349 (IPEC) | 2026 | – | GB-EAW | ❌ | ❌ | ❌ | ✅ |
+| Intellectual Property Enterprise Court | court | EWHC-Chancery-IPEC | ewhc/ipec | [2014] EWHC 349 (IPEC) | 2013 | – | GB-EAW | ✅ | ✅ | ✅ | ✅ |
+| Intellectual Property List | court | EWHC-BPD-IntellectualProperty | – | – | 2026 | – | GB-EAW | ❌ | ❌ | ❌ | ✅ |
+| Intellectual Property List | court | EWHC-Chancery-IntellectualProperty | – | – | – | – | GB-EAW | ❌ | ❌ | ❌ | ✅ |
+| King's / Queen's Bench Division | court | TNA-EWHC-KBQBD | ewhc/kb | [2022] EWHC 2387 (KB) | 2003 | – | GB-EAW | ❌ | ✅ | ✅ | ✅ |
+| King's Bench Division | court | EWHC-KBD | ewhc/kb | [2024] EWHC 285 (KB) | 2022 | – | GB-EAW | ✅ | ❌ | ❌ | ✅ |
+| Mercantile Court | court | EWHC-Mercantile | ewhc/mercantile | [2014] EWHC 1195 (Mercantile) | 2008 | 2014 | GB-EAW | ✅ | ✅ | ✅ | ✅ |
+| Patents Court | court | EWHC-BPD-Patents | ewhc/pat | [2015] EWHC 3163 (Pat) | 2026 | – | GB-EAW | ❌ | ❌ | ❌ | ✅ |
+| Patents Court | court | EWHC-Chancery-Patents | ewhc/pat | [2015] EWHC 3163 (Pat) | 2003 | – | GB-EAW | ✅ | ✅ | ✅ | ✅ |
+| Planning Court | court | EWHC-KBD-Planning | – | – | – | – | GB-EAW | ❌ | ❌ | ❌ | ✅ |
+| Planning Court | court | EWHC-QBD-Planning | – | – | – | – | GB-EAW | ❌ | ❌ | ❌ | ✅ |
+| Property, Trusts and Probate List | court | EWHC-BPD-PropertyTrustsProbate | – | – | 2026 | – | GB-EAW | ❌ | ❌ | ❌ | ✅ |
+| Property, Trusts and Probate List | court | EWHC-Chancery-PropertyTrustsProbate | – | – | – | – | GB-EAW | ❌ | ❌ | ❌ | ✅ |
+| Queen's Bench Division | court | EWHC-QBD | ewhc/qb | [2019] EWHC 2488 (QB) | 2003 | 2022 | GB-EAW | ✅ | ❌ | ❌ | ✅ |
+| Revenue list | court | EWHC-BPD-Revenue | – | – | 2026 | – | GB-EAW | ❌ | ❌ | ❌ | ✅ |
+| Senior Courts Costs Office | court | EWHC-SeniorCourtsCosts | ewhc/scco | [2022] EWHC 3349 (SCCO) | 2003 | – | GB-EAW | ✅ | ✅ | ✅ | ✅ |
+| Technology and Construction Court | court | EWHC-BPD-TCC | ewhc/tcc | [2024] EWHC 802 (TCC) | 2026 | – | GB-EAW | ❌ | ❌ | ❌ | ✅ |
+| Technology and Construction Court | court | EWHC-KBD-TCC | ewhc/tcc | [2024] EWHC 802 (TCC) | 2003 | – | GB-EAW | ❌ | ❌ | ❌ | ✅ |
+| Technology and Construction Court | court | EWHC-QBD-TCC | ewhc/tcc | [2014] EWHC 1800 (TCC) | 2003 | – | GB-EAW | ✅ | ✅ | ✅ | ✅ |
 
 ## Other courts (other_courts)
 
-| Name | Noun | Code | Param | Example NCNs | Start | End | Show to editors? | Advanced search filter? | Show in public directory? | Of record? |
-| ---- | ---- | ---- | ----- | ------------ | ----- | --- | ----- | ----------- | ----------- | ---------- |
-| Court of Protection (High court judges) | court | EWCOP-T3 | ewcop/t3 | [2024] EWCOP 44 (T3) | 2009 | – | ❌ | ✅ | ❌ | ✅ |
-| Court of Protection | court | EWCOP | ewcop | [2016] EWCOP 11 | 2009 | – | ✅ | ❌ | ✅ | ❌ |
-| Family Court (High court judges) | court | EWFC | ewfc | [2024] EWFC 141 | 2014 | – | ✅ | ✅ | ✅ | ✅ |
+| Name | Noun | Code | Param | Example NCNs | Start | End | Geographical jurisdiction | Show to editors? | Advanced search filter? | Show in public directory? | Of record? |
+| ---- | ---- | ---- | ----- | ------------ | ----- | --- | ----------------------- | ----- | ----------- | ----------- | ---------- |
+| Court of Protection (High court judges) | court | EWCOP-T3 | ewcop/t3 | [2024] EWCOP 44 (T3) | 2009 | – | GB-EAW | ❌ | ✅ | ❌ | ✅ |
+| Court of Protection | court | EWCOP | ewcop | [2016] EWCOP 11 | 2009 | – | GB-EAW | ✅ | ❌ | ✅ | ❌ |
+| Family Court (High court judges) | court | EWFC | ewfc | [2024] EWFC 141 | 2014 | – | GB-EAW | ✅ | ✅ | ✅ | ✅ |
 
 ## Specialist Tribunals (specialist_tribunals)
 
-| Name | Noun | Code | Param | Example NCNs | Start | End | Show to editors? | Advanced search filter? | Show in public directory? | Of record? |
-| ---- | ---- | ---- | ----- | ------------ | ----- | --- | ----- | ----------- | ----------- | ---------- |
-| Employment Appeal Tribunal | tribunal | EAT | eat | [2024] EAT 100 | 2021 | – | ✅ | ✅ | ✅ | ✅ |
-| Investigatory Powers Tribunal | tribunal | UKIPT | ukiptrib | [2023] UKIPTrib 11 | 2023 | – | ✅ | ✅ | ✅ | ✅ |
-| Pathogens Access Appeal Commission | tribunal | PAAC | paac | – | – | – | ✅ | ❌ | ✅ | ❌ |
-| Proscribed Organisations Appeal Commission | tribunal | POAC | poac | – | – | – | ✅ | ✅ | ✅ | ✅ |
-| Special Immigration Appeals Commission | tribunal | SIAC | siac | – | – | – | ✅ | ✅ | ✅ | ✅ |
+| Name | Noun | Code | Param | Example NCNs | Start | End | Geographical jurisdiction | Show to editors? | Advanced search filter? | Show in public directory? | Of record? |
+| ---- | ---- | ---- | ----- | ------------ | ----- | --- | ----------------------- | ----- | ----------- | ----------- | ---------- |
+| Employment Appeal Tribunal | tribunal | EAT | eat | [2024] EAT 100 | 2021 | – | GB-GBN | ✅ | ✅ | ✅ | ✅ |
+| Investigatory Powers Tribunal | tribunal | UKIPT | ukiptrib | [2023] UKIPTrib 11 | 2023 | – | GB-UKM | ✅ | ✅ | ✅ | ✅ |
+| Pathogens Access Appeal Commission | tribunal | PAAC | paac | – | – | – | GB-UKM | ✅ | ❌ | ✅ | ❌ |
+| Proscribed Organisations Appeal Commission | tribunal | POAC | poac | – | – | – | GB-UKM | ✅ | ✅ | ✅ | ✅ |
+| Special Immigration Appeals Commission | tribunal | SIAC | siac | – | – | – | GB-UKM | ✅ | ✅ | ✅ | ✅ |
 
 ## Upper Tribunals (upper_tribunals)
 
-| Name | Noun | Code | Param | Example NCNs | Start | End | Show to editors? | Advanced search filter? | Show in public directory? | Of record? |
-| ---- | ---- | ---- | ----- | ------------ | ----- | --- | ----- | ----------- | ----------- | ---------- |
-| Administrative Appeals Chamber | tribunal | UKUT-AAC | ukut/aac | [2024] UKUT 326 (AAC) | 2011 | – | ✅ | ✅ | ✅ | ✅ |
-| Asylum & Immigration Tribunal | tribunal | UKAIT | ukait | [2009] UKAIT 10 | 2003 | 2010 | ❌ | ❌ | ❌ | ❌ |
-| Immigration and Asylum Chamber | tribunal | UKUT-IAC | ukut/iac | [2016] UKUT 562 (IAC) | 2007 | – | ✅ | ✅ | ✅ | ✅ |
-| Lands Chamber | tribunal | UKUT-LC | ukut/lc | [2017] UKUT 135 (LC) | 2014 | – | ✅ | ✅ | ✅ | ✅ |
-| Tax and Chancery Chamber | tribunal | UKUT-TCC | ukut/tcc | [2017] UKUT 504 (TCC) | 2016 | – | ✅ | ✅ | ✅ | ✅ |
+| Name | Noun | Code | Param | Example NCNs | Start | End | Geographical jurisdiction | Show to editors? | Advanced search filter? | Show in public directory? | Of record? |
+| ---- | ---- | ---- | ----- | ------------ | ----- | --- | ----------------------- | ----- | ----------- | ----------- | ---------- |
+| Administrative Appeals Chamber | tribunal | UKUT-AAC | ukut/aac | [2024] UKUT 326 (AAC) | 2011 | – | GB-GBN | ✅ | ✅ | ✅ | ✅ |
+| Asylum & Immigration Tribunal | tribunal | UKAIT | ukait | [2009] UKAIT 10 | 2003 | 2010 | GB-UKM | ❌ | ❌ | ❌ | ❌ |
+| Immigration and Asylum Chamber | tribunal | UKUT-IAC | ukut/iac | [2016] UKUT 562 (IAC) | 2007 | – | GB-UKM | ✅ | ✅ | ✅ | ✅ |
+| Lands Chamber | tribunal | UKUT-LC | ukut/lc | [2017] UKUT 135 (LC) | 2014 | – | GB-EAW | ✅ | ✅ | ✅ | ✅ |
+| Tax and Chancery Chamber | tribunal | UKUT-TCC | ukut/tcc | [2017] UKUT 504 (TCC) | 2016 | – | GB-UKM | ✅ | ✅ | ✅ | ✅ |
 
 ## county_court
 
-| Name | Noun | Code | Param | Example NCNs | Start | End | Show to editors? | Advanced search filter? | Show in public directory? | Of record? |
-| ---- | ---- | ---- | ----- | ------------ | ----- | --- | ----- | ----------- | ----------- | ---------- |
-| County Court | court | EWCC | ewcc | [2025] EWCC 26 | 2019 | – | ✅ | ✅ | ✅ | ❌ |
+| Name | Noun | Code | Param | Example NCNs | Start | End | Geographical jurisdiction | Show to editors? | Advanced search filter? | Show in public directory? | Of record? |
+| ---- | ---- | ---- | ----- | ------------ | ----- | --- | ----------------------- | ----- | ----------- | ----------- | ---------- |
+| County Court | court | EWCC | ewcc | [2025] EWCC 26 | 2019 | – | GB-EAW | ✅ | ✅ | ✅ | ❌ |
 
 ## court_of_protection_district_judges
 
-| Name | Noun | Code | Param | Example NCNs | Start | End | Show to editors? | Advanced search filter? | Show in public directory? | Of record? |
-| ---- | ---- | ---- | ----- | ------------ | ----- | --- | ----- | ----------- | ----------- | ---------- |
-| Court of Protection (District judges) | court | EWCOP-T1 | ewcop/t1 | [2024] EWCOP 51 (T1) | 2009 | – | ❌ | ✅ | ❌ | ❌ |
+| Name | Noun | Code | Param | Example NCNs | Start | End | Geographical jurisdiction | Show to editors? | Advanced search filter? | Show in public directory? | Of record? |
+| ---- | ---- | ---- | ----- | ------------ | ----- | --- | ----------------------- | ----- | ----------- | ----------- | ---------- |
+| Court of Protection (District judges) | court | EWCOP-T1 | ewcop/t1 | [2024] EWCOP 51 (T1) | 2009 | – | GB-EAW | ❌ | ✅ | ❌ | ❌ |
 
 ## court_of_protection_circuit_judges
 
-| Name | Noun | Code | Param | Example NCNs | Start | End | Show to editors? | Advanced search filter? | Show in public directory? | Of record? |
-| ---- | ---- | ---- | ----- | ------------ | ----- | --- | ----- | ----------- | ----------- | ---------- |
-| Court of Protection (Circuit judges) | court | EWCOP-T2 | ewcop/t2 | [2023] EWCOP 75 (T2) | 2009 | – | ❌ | ✅ | ❌ | ❌ |
+| Name | Noun | Code | Param | Example NCNs | Start | End | Geographical jurisdiction | Show to editors? | Advanced search filter? | Show in public directory? | Of record? |
+| ---- | ---- | ---- | ----- | ------------ | ----- | --- | ----------------------- | ----- | ----------- | ----------- | ---------- |
+| Court of Protection (Circuit judges) | court | EWCOP-T2 | ewcop/t2 | [2023] EWCOP 75 (T2) | 2009 | – | GB-EAW | ❌ | ✅ | ❌ | ❌ |
 
 ## crown_court
 
-| Name | Noun | Code | Param | Example NCNs | Start | End | Show to editors? | Advanced search filter? | Show in public directory? | Of record? |
-| ---- | ---- | ---- | ----- | ------------ | ----- | --- | ----- | ----------- | ----------- | ---------- |
-| Crown Court | court | EWCR | ewcr | [2025] EWCR 3 | 2020 | – | ✅ | ✅ | ✅ | ❌ |
+| Name | Noun | Code | Param | Example NCNs | Start | End | Geographical jurisdiction | Show to editors? | Advanced search filter? | Show in public directory? | Of record? |
+| ---- | ---- | ---- | ----- | ------------ | ----- | --- | ----------------------- | ----- | ----------- | ----------- | ---------- |
+| Crown Court | court | EWCR | ewcr | [2025] EWCR 3 | 2020 | – | GB-EAW | ✅ | ✅ | ✅ | ❌ |
 
 ## family_court_district_and_circuit_judges
 
-| Name | Noun | Code | Param | Example NCNs | Start | End | Show to editors? | Advanced search filter? | Show in public directory? | Of record? |
-| ---- | ---- | ---- | ----- | ------------ | ----- | --- | ----- | ----------- | ----------- | ---------- |
-| Family Court (District and circuit judges) | court | EWFC-B | ewfc/b | [2025] EWFC 79 (B) | 2009 | – | ❌ | ✅ | ❌ | ❌ |
+| Name | Noun | Code | Param | Example NCNs | Start | End | Geographical jurisdiction | Show to editors? | Advanced search filter? | Show in public directory? | Of record? |
+| ---- | ---- | ---- | ----- | ------------ | ----- | --- | ----------------------- | ----- | ----------- | ----------- | ---------- |
+| Family Court (District and circuit judges) | court | EWFC-B | ewfc/b | [2025] EWFC 79 (B) | 2009 | – | GB-EAW | ❌ | ✅ | ❌ | ❌ |
 
 ## First-tier Tribunals (first_tier_tribunals)
 
-| Name | Noun | Code | Param | Example NCNs | Start | End | Show to editors? | Advanced search filter? | Show in public directory? | Of record? |
-| ---- | ---- | ---- | ----- | ------------ | ----- | --- | ----- | ----------- | ----------- | ---------- |
-| Care Standards | tribunal | UKFTT-HESC | ukftt/hesc | [2025] UKFTT 1104 (HESC) | 1985 | – | ✅ | ✅ | ✅ | ❌ |
-| Employment Tribunal | tribunal | ET | – | – | 2022 | – | ❌ | ❌ | ❌ | ❌ |
-| General Regulatory Chamber | tribunal | UKFTT-GRC | ukftt/grc | [2024] UKFTT 1069 (GRC) | 2019 | – | ✅ | ✅ | ✅ | ❌ |
-| Immigration and Asylum Chamber | tribunal | UKFTT-IAC | ukftt/iac | – | 2010 | – | ✅ | ✅ | ✅ | ❌ |
-| Land Registration Division (Property Chamber) | tribunal | FTT-PC | ftt/pc | [2025] UKFTT 1077 (PC) | – | – | ❌ | ✅ | ✅ | ❌ |
-| Primary Health Lists | tribunal | FTT-PHL | ftt/phl | – | – | – | ❌ | ✅ | ✅ | ❌ |
-| Tax Chamber | tribunal | UKFTT-TC | ukftt/tc | [2022] UKFTT 159 (TC) | 2019 | – | ✅ | ✅ | ✅ | ❌ |
+| Name | Noun | Code | Param | Example NCNs | Start | End | Geographical jurisdiction | Show to editors? | Advanced search filter? | Show in public directory? | Of record? |
+| ---- | ---- | ---- | ----- | ------------ | ----- | --- | ----------------------- | ----- | ----------- | ----------- | ---------- |
+| Care Standards | tribunal | UKFTT-HESC | ukftt/hesc | [2025] UKFTT 1104 (HESC) | 1985 | – | GB-EAW | ✅ | ✅ | ✅ | ❌ |
+| Employment Tribunal | tribunal | ET | – | – | 2022 | – | GB-GBN | ❌ | ❌ | ❌ | ❌ |
+| General Regulatory Chamber | tribunal | UKFTT-GRC | ukftt/grc | [2024] UKFTT 1069 (GRC) | 2019 | – | GB-UKM | ✅ | ✅ | ✅ | ❌ |
+| Immigration and Asylum Chamber | tribunal | UKFTT-IAC | ukftt/iac | – | 2010 | – | GB-UKM | ✅ | ✅ | ✅ | ❌ |
+| Land Registration Division (Property Chamber) | tribunal | FTT-PC | ftt/pc | [2025] UKFTT 1077 (PC) | – | – | GB-EAW | ❌ | ✅ | ✅ | ❌ |
+| Primary Health Lists | tribunal | FTT-PHL | ftt/phl | – | – | – | GB-EAW | ❌ | ✅ | ✅ | ❌ |
+| Tax Chamber | tribunal | UKFTT-TC | ukftt/tc | [2022] UKFTT 159 (TC) | 2019 | – | GB-UKM | ✅ | ✅ | ✅ | ❌ |
 
 ## Historic Tribunals (historic_tribunals)
 
-| Name | Noun | Code | Param | Example NCNs | Start | End | Show to editors? | Advanced search filter? | Show in public directory? | Of record? |
-| ---- | ---- | ---- | ----- | ------------ | ----- | --- | ----- | ----------- | ----------- | ---------- |
-| Claims Management Services Tribunal | tribunal | FTT-Claims | ftt/claims | – | 2006 | 2010 | ✅ | ✅ | ✅ | ❌ |
-| Consumer Credit Appeals Tribunal | tribunal | UKFTT-Credit | ukftt/credit | – | 2008 | 2013 | ✅ | ✅ | ✅ | ❌ |
-| Estate Agents Tribunal | tribunal | UKFTT-Estate | ukftt/estate | – | 2009 | 2010 | ✅ | ✅ | ✅ | ❌ |
-| Financial Services Tribunal | tribunal | UKFSMT | ukfsmt | – | 2002 | 2010 | ✅ | ✅ | ✅ | ❌ |
-| Immigration Services Tribunal | tribunal | UKIST | ukist | – | 2001 | 2010 | ✅ | ✅ | ✅ | ❌ |
-| Information Tribunal | tribunal | UKIT | ukit | – | 1990 | 2010 | ✅ | ✅ | ✅ | ❌ |
-| Pensions Regulator Tribunal | tribunal | UKPRT | ukprt | – | 2006 | 2010 | ✅ | ✅ | ✅ | ❌ |
-| Special Commissioners of Income Tax | tribunal | UKSPC | ukspc | – | 1999 | 2009 | ✅ | ✅ | ✅ | ❌ |
-| Transport Tribunal | tribunal | FTT-Transport | ftt/transport | – | 2000 | 2010 | ✅ | ✅ | ✅ | ❌ |
-| VAT and Duties Tribunal | tribunal | UKVAT | ukvat | – | 1989 | 2009 | ✅ | ✅ | ✅ | ❌ |
+| Name | Noun | Code | Param | Example NCNs | Start | End | Geographical jurisdiction | Show to editors? | Advanced search filter? | Show in public directory? | Of record? |
+| ---- | ---- | ---- | ----- | ------------ | ----- | --- | ----------------------- | ----- | ----------- | ----------- | ---------- |
+| Claims Management Services Tribunal | tribunal | FTT-Claims | ftt/claims | – | 2006 | 2010 | GB-EAW | ✅ | ✅ | ✅ | ❌ |
+| Consumer Credit Appeals Tribunal | tribunal | UKFTT-Credit | ukftt/credit | – | 2008 | 2013 | GB-UKM | ✅ | ✅ | ✅ | ❌ |
+| Estate Agents Tribunal | tribunal | UKFTT-Estate | ukftt/estate | – | 2009 | 2010 | GB-UKM | ✅ | ✅ | ✅ | ❌ |
+| Financial Services Tribunal | tribunal | UKFSMT | ukfsmt | – | 2002 | 2010 | GB-UKM | ✅ | ✅ | ✅ | ❌ |
+| Immigration Services Tribunal | tribunal | UKIST | ukist | – | 2001 | 2010 | GB-UKM | ✅ | ✅ | ✅ | ❌ |
+| Information Tribunal | tribunal | UKIT | ukit | – | 1990 | 2010 | GB-UKM | ✅ | ✅ | ✅ | ❌ |
+| Pensions Regulator Tribunal | tribunal | UKPRT | ukprt | – | 2006 | 2010 | GB-UKM | ✅ | ✅ | ✅ | ❌ |
+| Special Commissioners of Income Tax | tribunal | UKSPC | ukspc | – | 1999 | 2009 | GB-UKM | ✅ | ✅ | ✅ | ❌ |
+| Transport Tribunal | tribunal | FTT-Transport | ftt/transport | – | 2000 | 2010 | GB-GBN | ✅ | ✅ | ✅ | ❌ |
+| VAT and Duties Tribunal | tribunal | UKVAT | ukvat | – | 1989 | 2009 | GB-UKM | ✅ | ✅ | ✅ | ❌ |

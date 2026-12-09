@@ -109,6 +109,12 @@
       "description": "Is this court a court of record?",
       "type": "boolean"
     },
+    "geographical_jurisdiction": {
+      "title": "Geographical jurisdiction",
+      "description": "The ISO-3166:2 code representing the geographical jurisdiction of this court.",
+      "type": "string",
+      "enum": ["GB-EAW", "GB-GBN", "GB-UKM"]
+    },
     "jurisdictions": {
       "type": "array",
       "items": {
@@ -159,6 +165,7 @@
     "name",
     "noun",
     "link",
+    "geographical_jurisdiction",
     "show_to_editors",
     "show_in_search_filters",
     "show_in_public_directory"
