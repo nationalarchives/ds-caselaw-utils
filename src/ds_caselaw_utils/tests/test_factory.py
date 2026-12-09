@@ -92,5 +92,6 @@ def test_factory():
         for key in ("courts", "court"):
             for court in group[key]:
                 court["noun"] = "court"
+                court["geographical_jurisdiction"] = "GB-UKM"
 
     assert output_data == make_court_repo_valid(input_data)

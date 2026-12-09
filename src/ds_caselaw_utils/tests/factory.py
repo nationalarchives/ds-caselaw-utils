@@ -16,6 +16,8 @@ def make_court_valid(data, noun="court") -> RawCourt:
             data[keyword] = f"placeholder {keyword}"
     if "noun" not in data:
         data["noun"] = noun
+    if "geographical_jurisdiction" not in data:
+        data["geographical_jurisdiction"] = "GB-UKM"
     for keyword in ["show_in_search_filters", "show_in_public_directory", "show_to_editors"]:
         if keyword not in data:
             data[keyword] = True

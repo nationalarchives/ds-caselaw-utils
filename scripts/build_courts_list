@@ -62,10 +62,10 @@ class CourtOutputBuilder:
                     f.write(f"\n## {group['name']}\n")
 
                 f.write(
-                    "\n| Name | Noun | Code | Param | Example NCNs | Start | End | Show to editors? | Advanced search filter? | Show in public directory? | Of record? |\n",
+                    "\n| Name | Noun | Code | Param | Example NCNs | Start | End | Geographical jurisdiction | Show to editors? | Advanced search filter? | Show in public directory? | Of record? |\n",
                 )
                 f.write(
-                    "| ---- | ---- | ---- | ----- | ------------ | ----- | --- | ----- | ----------- | ----------- | ---------- |\n"
+                    "| ---- | ---- | ---- | ----- | ------------ | ----- | --- | ----------------------- | ----- | ----------- | ----------- | ---------- |\n"
                 )
 
                 for court in sorted(
@@ -96,6 +96,9 @@ class CourtOutputBuilder:
 
                     f.write(" | ")
                     f.write(str(court["end_year"]) if "end_year" in court else "–")
+
+                    f.write(" | ")
+                    f.write(court["geographical_jurisdiction"])
 
                     f.write(" | ")
                     f.write("✅" if court["show_to_editors"] else "❌")
@@ -140,6 +143,7 @@ class CourtOutputBuilder:
                     "link",
                     "description",
                     "court_of_record",
+                    "geographical_jurisdiction",
                 ]
             )
 
@@ -176,6 +180,7 @@ class CourtOutputBuilder:
                             court.get("link", ""),
                             description,
                             court.get("court_of_record", False),
+                            court["geographical_jurisdiction"],
                         ]
                     )
 

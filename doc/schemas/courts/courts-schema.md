@@ -35,15 +35,16 @@
       - [1.4.1.19. Property `Raw Court Repository > Raw Court Group > courts > Raw Court > show_in_public_directory`](#items_courts_items_show_in_public_directory)
       - [1.4.1.20. Property `Raw Court Repository > Raw Court Group > courts > Raw Court > ended`](#items_courts_items_ended)
       - [1.4.1.21. Property `Raw Court Repository > Raw Court Group > courts > Raw Court > court_of_record`](#items_courts_items_court_of_record)
-      - [1.4.1.22. Property `Raw Court Repository > Raw Court Group > courts > Raw Court > jurisdictions`](#items_courts_items_jurisdictions)
-        - [1.4.1.22.1. Raw Court Repository > Raw Court Group > courts > Raw Court > jurisdictions > Raw Jurisdiction](#items_courts_items_jurisdictions_items)
-          - [1.4.1.22.1.1. Property `Raw Court Repository > Raw Court Group > courts > Raw Court > jurisdictions > Raw Jurisdiction > prefix`](#items_courts_items_jurisdictions_items_prefix)
-          - [1.4.1.22.1.2. Property `Raw Court Repository > Raw Court Group > courts > Raw Court > jurisdictions > Raw Jurisdiction > name`](#items_courts_items_jurisdictions_items_name)
-          - [1.4.1.22.1.3. Property `Raw Court Repository > Raw Court Group > courts > Raw Court > jurisdictions > Raw Jurisdiction > code`](#items_courts_items_jurisdictions_items_code)
-      - [1.4.1.23. Property `Raw Court Repository > Raw Court Group > courts > Raw Court > relationships`](#items_courts_items_relationships)
-        - [1.4.1.23.1. Raw Court Repository > Raw Court Group > courts > Raw Court > relationships > Court relationship](#items_courts_items_relationships_items)
-          - [1.4.1.23.1.1. Property `Raw Court Repository > Raw Court Group > courts > Raw Court > relationships > Court relationship > court_code`](#items_courts_items_relationships_items_court_code)
-          - [1.4.1.23.1.2. Property `Raw Court Repository > Raw Court Group > courts > Raw Court > relationships > Court relationship > relationship_type`](#items_courts_items_relationships_items_relationship_type)
+      - [1.4.1.22. Property `Raw Court Repository > Raw Court Group > courts > Raw Court > geographical_jurisdiction`](#items_courts_items_geographical_jurisdiction)
+      - [1.4.1.23. Property `Raw Court Repository > Raw Court Group > courts > Raw Court > jurisdictions`](#items_courts_items_jurisdictions)
+        - [1.4.1.23.1. Raw Court Repository > Raw Court Group > courts > Raw Court > jurisdictions > Raw Jurisdiction](#items_courts_items_jurisdictions_items)
+          - [1.4.1.23.1.1. Property `Raw Court Repository > Raw Court Group > courts > Raw Court > jurisdictions > Raw Jurisdiction > prefix`](#items_courts_items_jurisdictions_items_prefix)
+          - [1.4.1.23.1.2. Property `Raw Court Repository > Raw Court Group > courts > Raw Court > jurisdictions > Raw Jurisdiction > name`](#items_courts_items_jurisdictions_items_name)
+          - [1.4.1.23.1.3. Property `Raw Court Repository > Raw Court Group > courts > Raw Court > jurisdictions > Raw Jurisdiction > code`](#items_courts_items_jurisdictions_items_code)
+      - [1.4.1.24. Property `Raw Court Repository > Raw Court Group > courts > Raw Court > relationships`](#items_courts_items_relationships)
+        - [1.4.1.24.1. Raw Court Repository > Raw Court Group > courts > Raw Court > relationships > Court relationship](#items_courts_items_relationships_items)
+          - [1.4.1.24.1.1. Property `Raw Court Repository > Raw Court Group > courts > Raw Court > relationships > Court relationship > court_code`](#items_courts_items_relationships_items_court_code)
+          - [1.4.1.24.1.2. Property `Raw Court Repository > Raw Court Group > courts > Raw Court > relationships > Court relationship > relationship_type`](#items_courts_items_relationships_items_relationship_type)
 
 **Title:** Raw Court Repository
 
@@ -134,28 +135,29 @@
 | **Additional properties** | Not allowed        |
 | **Defined in**            | court.schema.json# |
 
-| Property                                                                    | Pattern | Type             | Deprecated | Definition                              | Title/Description                      |
-| --------------------------------------------------------------------------- | ------- | ---------------- | ---------- | --------------------------------------- | -------------------------------------- |
-| + [code](#items_courts_items_code )                                         | No      | string           | No         | In ./court.schema.json#/$defs/CourtCode | Court Code                             |
-| + [name](#items_courts_items_name )                                         | No      | string           | No         | -                                       | Name                                   |
-| + [noun](#items_courts_items_noun )                                         | No      | enum (of string) | No         | -                                       | Noun                                   |
-| - [long_name](#items_courts_items_long_name )                               | No      | string           | No         | -                                       | Long Name                              |
-| - [grouped_name](#items_courts_items_grouped_name )                         | No      | string           | No         | -                                       | -                                      |
-| - [param](#items_courts_items_param )                                       | No      | string           | No         | -                                       | Search parameter                       |
-| - [extra_params](#items_courts_items_extra_params )                         | No      | array of string  | No         | -                                       | Extra parameters                       |
-| - [ncn_pattern](#items_courts_items_ncn_pattern )                           | No      | string           | No         | -                                       | Neutral Citation Pattern               |
-| - [ncn_examples](#items_courts_items_ncn_examples )                         | No      | array of string  | No         | -                                       | Neutral Citation examples              |
-| + [link](#items_courts_items_link )                                         | No      | string           | No         | -                                       | -                                      |
-| - [identifier_iri](#items_courts_items_identifier_iri )                     | No      | string           | No         | -                                       | -                                      |
-| - [start_year](#items_courts_items_start_year )                             | No      | integer          | No         | -                                       | Start year                             |
-| - [end_year](#items_courts_items_end_year )                                 | No      | integer          | No         | -                                       | End year                               |
-| + [show_to_editors](#items_courts_items_show_to_editors )                   | No      | boolean          | No         | -                                       | Show to editors                        |
-| + [show_in_search_filters](#items_courts_items_show_in_search_filters )     | No      | boolean          | No         | -                                       | Show in search filters                 |
-| + [show_in_public_directory](#items_courts_items_show_in_public_directory ) | No      | boolean          | No         | -                                       | Show in courts and tribunals directory |
-| - [ended](#items_courts_items_ended )                                       | No      | boolean          | No         | -                                       | Ended                                  |
-| - [court_of_record](#items_courts_items_court_of_record )                   | No      | boolean          | No         | -                                       | Court of record                        |
-| - [jurisdictions](#items_courts_items_jurisdictions )                       | No      | array of object  | No         | -                                       | -                                      |
-| - [relationships](#items_courts_items_relationships )                       | No      | array of object  | No         | -                                       | Relationships                          |
+| Property                                                                      | Pattern | Type             | Deprecated | Definition                              | Title/Description                      |
+| ----------------------------------------------------------------------------- | ------- | ---------------- | ---------- | --------------------------------------- | -------------------------------------- |
+| + [code](#items_courts_items_code )                                           | No      | string           | No         | In ./court.schema.json#/$defs/CourtCode | Court Code                             |
+| + [name](#items_courts_items_name )                                           | No      | string           | No         | -                                       | Name                                   |
+| + [noun](#items_courts_items_noun )                                           | No      | enum (of string) | No         | -                                       | Noun                                   |
+| - [long_name](#items_courts_items_long_name )                                 | No      | string           | No         | -                                       | Long Name                              |
+| - [grouped_name](#items_courts_items_grouped_name )                           | No      | string           | No         | -                                       | -                                      |
+| - [param](#items_courts_items_param )                                         | No      | string           | No         | -                                       | Search parameter                       |
+| - [extra_params](#items_courts_items_extra_params )                           | No      | array of string  | No         | -                                       | Extra parameters                       |
+| - [ncn_pattern](#items_courts_items_ncn_pattern )                             | No      | string           | No         | -                                       | Neutral Citation Pattern               |
+| - [ncn_examples](#items_courts_items_ncn_examples )                           | No      | array of string  | No         | -                                       | Neutral Citation examples              |
+| + [link](#items_courts_items_link )                                           | No      | string           | No         | -                                       | -                                      |
+| - [identifier_iri](#items_courts_items_identifier_iri )                       | No      | string           | No         | -                                       | -                                      |
+| - [start_year](#items_courts_items_start_year )                               | No      | integer          | No         | -                                       | Start year                             |
+| - [end_year](#items_courts_items_end_year )                                   | No      | integer          | No         | -                                       | End year                               |
+| + [show_to_editors](#items_courts_items_show_to_editors )                     | No      | boolean          | No         | -                                       | Show to editors                        |
+| + [show_in_search_filters](#items_courts_items_show_in_search_filters )       | No      | boolean          | No         | -                                       | Show in search filters                 |
+| + [show_in_public_directory](#items_courts_items_show_in_public_directory )   | No      | boolean          | No         | -                                       | Show in courts and tribunals directory |
+| - [ended](#items_courts_items_ended )                                         | No      | boolean          | No         | -                                       | Ended                                  |
+| - [court_of_record](#items_courts_items_court_of_record )                     | No      | boolean          | No         | -                                       | Court of record                        |
+| + [geographical_jurisdiction](#items_courts_items_geographical_jurisdiction ) | No      | enum (of string) | No         | -                                       | Geographical jurisdiction              |
+| - [jurisdictions](#items_courts_items_jurisdictions )                         | No      | array of object  | No         | -                                       | -                                      |
+| - [relationships](#items_courts_items_relationships )                         | No      | array of object  | No         | -                                       | Relationships                          |
 
 | All of(Requirement)                    |
 | -------------------------------------- |
@@ -475,7 +477,23 @@ Must be one of:
 
 **Description:** Is this court a court of record?
 
-##### <a name="items_courts_items_jurisdictions"></a>1.4.1.22. Property `Raw Court Repository > Raw Court Group > courts > Raw Court > jurisdictions`
+##### <a name="items_courts_items_geographical_jurisdiction"></a>1.4.1.22. Property `Raw Court Repository > Raw Court Group > courts > Raw Court > geographical_jurisdiction`
+
+**Title:** Geographical jurisdiction
+
+|              |                    |
+| ------------ | ------------------ |
+| **Type**     | `enum (of string)` |
+| **Required** | Yes                |
+
+**Description:** The ISO-3166:2 code representing the geographical jurisdiction of this court.
+
+Must be one of:
+* "GB-EAW"
+* "GB-GBN"
+* "GB-UKM"
+
+##### <a name="items_courts_items_jurisdictions"></a>1.4.1.23. Property `Raw Court Repository > Raw Court Group > courts > Raw Court > jurisdictions`
 
 |              |                   |
 | ------------ | ----------------- |
@@ -494,7 +512,7 @@ Must be one of:
 | ----------------------------------------------------------- | ----------- |
 | [Raw Jurisdiction](#items_courts_items_jurisdictions_items) | -           |
 
-###### <a name="items_courts_items_jurisdictions_items"></a>1.4.1.22.1. Raw Court Repository > Raw Court Group > courts > Raw Court > jurisdictions > Raw Jurisdiction
+###### <a name="items_courts_items_jurisdictions_items"></a>1.4.1.23.1. Raw Court Repository > Raw Court Group > courts > Raw Court > jurisdictions > Raw Jurisdiction
 
 **Title:** Raw Jurisdiction
 
@@ -510,28 +528,28 @@ Must be one of:
 | + [name](#items_courts_items_jurisdictions_items_name )     | No      | string | No         | -          | -                 |
 | + [code](#items_courts_items_jurisdictions_items_code )     | No      | string | No         | -          | -                 |
 
-###### <a name="items_courts_items_jurisdictions_items_prefix"></a>1.4.1.22.1.1. Property `Raw Court Repository > Raw Court Group > courts > Raw Court > jurisdictions > Raw Jurisdiction > prefix`
+###### <a name="items_courts_items_jurisdictions_items_prefix"></a>1.4.1.23.1.1. Property `Raw Court Repository > Raw Court Group > courts > Raw Court > jurisdictions > Raw Jurisdiction > prefix`
 
 |              |          |
 | ------------ | -------- |
 | **Type**     | `string` |
 | **Required** | Yes      |
 
-###### <a name="items_courts_items_jurisdictions_items_name"></a>1.4.1.22.1.2. Property `Raw Court Repository > Raw Court Group > courts > Raw Court > jurisdictions > Raw Jurisdiction > name`
+###### <a name="items_courts_items_jurisdictions_items_name"></a>1.4.1.23.1.2. Property `Raw Court Repository > Raw Court Group > courts > Raw Court > jurisdictions > Raw Jurisdiction > name`
 
 |              |          |
 | ------------ | -------- |
 | **Type**     | `string` |
 | **Required** | Yes      |
 
-###### <a name="items_courts_items_jurisdictions_items_code"></a>1.4.1.22.1.3. Property `Raw Court Repository > Raw Court Group > courts > Raw Court > jurisdictions > Raw Jurisdiction > code`
+###### <a name="items_courts_items_jurisdictions_items_code"></a>1.4.1.23.1.3. Property `Raw Court Repository > Raw Court Group > courts > Raw Court > jurisdictions > Raw Jurisdiction > code`
 
 |              |          |
 | ------------ | -------- |
 | **Type**     | `string` |
 | **Required** | Yes      |
 
-##### <a name="items_courts_items_relationships"></a>1.4.1.23. Property `Raw Court Repository > Raw Court Group > courts > Raw Court > relationships`
+##### <a name="items_courts_items_relationships"></a>1.4.1.24. Property `Raw Court Repository > Raw Court Group > courts > Raw Court > relationships`
 
 **Title:** Relationships
 
@@ -554,7 +572,7 @@ Must be one of:
 | ------------------------------------------------------------- | --------------------------------------------------------- |
 | [Court relationship](#items_courts_items_relationships_items) | An object describing the relationship between two courts. |
 
-###### <a name="items_courts_items_relationships_items"></a>1.4.1.23.1. Raw Court Repository > Raw Court Group > courts > Raw Court > relationships > Court relationship
+###### <a name="items_courts_items_relationships_items"></a>1.4.1.24.1. Raw Court Repository > Raw Court Group > courts > Raw Court > relationships > Court relationship
 
 **Title:** Court relationship
 
@@ -571,7 +589,7 @@ Must be one of:
 | + [court_code](#items_courts_items_relationships_items_court_code )               | No      | string           | No         | Same as [code](#items_courts_items_code ) | Court Code        |
 | - [relationship_type](#items_courts_items_relationships_items_relationship_type ) | No      | enum (of string) | No         | -                                         | -                 |
 
-###### <a name="items_courts_items_relationships_items_court_code"></a>1.4.1.23.1.1. Property `Raw Court Repository > Raw Court Group > courts > Raw Court > relationships > Court relationship > court_code`
+###### <a name="items_courts_items_relationships_items_court_code"></a>1.4.1.24.1.1. Property `Raw Court Repository > Raw Court Group > courts > Raw Court > relationships > Court relationship > court_code`
 
 **Title:** Court Code
 
@@ -581,7 +599,7 @@ Must be one of:
 | **Required**           | Yes                              |
 | **Same definition as** | [code](#items_courts_items_code) |
 
-###### <a name="items_courts_items_relationships_items_relationship_type"></a>1.4.1.23.1.2. Property `Raw Court Repository > Raw Court Group > courts > Raw Court > relationships > Court relationship > relationship_type`
+###### <a name="items_courts_items_relationships_items_relationship_type"></a>1.4.1.24.1.2. Property `Raw Court Repository > Raw Court Group > courts > Raw Court > relationships > Court relationship > relationship_type`
 
 |              |                    |
 | ------------ | ------------------ |

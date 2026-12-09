@@ -29,6 +29,21 @@ class CourtRelationship(TypedDict, total=False):
     relationship_type: "_CourtRelationshipRelationshipType"
 
 
+GeographicalJurisdiction = Literal['GB-EAW'] | Literal['GB-GBN'] | Literal['GB-UKM']
+r"""
+Geographical jurisdiction.
+
+The ISO-3166:2 code representing the geographical jurisdiction of this court.
+"""
+GEOGRAPHICALJURISDICTION_GB_EAW: Literal['GB-EAW'] = "GB-EAW"
+r"""The values for the 'Geographical jurisdiction' enum"""
+GEOGRAPHICALJURISDICTION_GB_GBN: Literal['GB-GBN'] = "GB-GBN"
+r"""The values for the 'Geographical jurisdiction' enum"""
+GEOGRAPHICALJURISDICTION_GB_UKM: Literal['GB-UKM'] = "GB-UKM"
+r"""The values for the 'Geographical jurisdiction' enum"""
+
+
+
 NeutralCitationNumber = str
 r"""
 Neutral Citation Number.
@@ -218,6 +233,15 @@ class RawCourt(TypedDict, total=False):
     Court of record.
 
     Is this court a court of record?
+    """
+
+    geographical_jurisdiction: Required["GeographicalJurisdiction"]
+    r"""
+    Geographical jurisdiction.
+
+    The ISO-3166:2 code representing the geographical jurisdiction of this court.
+
+    Required property
     """
 
     jurisdictions: list["RawJurisdiction"]

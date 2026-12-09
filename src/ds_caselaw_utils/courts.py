@@ -18,6 +18,7 @@ from ruamel.yaml import YAML
 
 from ds_caselaw_utils.types.courts_schema_autogen import (
     CourtRelationship,
+    GeographicalJurisdiction,
     Noun,
     RawCourt,
     RawCourtRepository,
@@ -67,6 +68,7 @@ class Court:
         self.code: CourtCode = CourtCode(data["code"])
         self.name: str = data["name"]
         self.noun: Noun = data["noun"]
+        self.geographical_jurisdiction: GeographicalJurisdiction = data["geographical_jurisdiction"]
         self.is_ended: bool = data.get("ended") or False
         self.is_court_of_record: bool = data.get("court_of_record") or False
         self.long_name: str = data.get("long_name") or data["name"]
@@ -149,6 +151,10 @@ class CourtWithJurisdiction(Court):
     @property
     def noun(self) -> Noun:
         return self.court.noun
+
+    @property
+    def geographical_jurisdiction(self) -> GeographicalJurisdiction:
+        return self.court.geographical_jurisdiction
 
     @property
     def grouped_name(self) -> str:
