@@ -2,11 +2,11 @@
 
 All notable changes to this project will be documented in this file.
 
-## Unreleased
+## v5.4.0 (2026-12-10)
 
 ### Feat
 
-- **Courts**: add `geographical_jurisdiction` (ISO-3166:2 code: `GB-EAW`, `GB-GBN`, or `GB-UKM`) to court schema, data, `Court` model, and rendered court lists (Markdown, JSON, CSV)
+- **courts**: add ISO-3166:2 geographical jurisdiction to court registry
 
 ## v5.3.0 (2026-11-30)
 
